@@ -1,0 +1,18 @@
+{
+  "username": "Diego",
+  "playlist": {
+    "name": "Musicona",
+    "songs": [
+      {
+        "title": "Lario",
+        "artist": "Lazza",
+        "duration": 3.33
+      },
+      {
+        "title": "Davide e Golia",
+        "artist": "Kid Yugi",
+        "duration": 3.42
+      }
+    ]
+  }
+}
